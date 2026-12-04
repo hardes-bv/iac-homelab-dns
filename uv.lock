@@ -260,16 +260,16 @@ wheels = [
 
 [[package]]
 name = "pulumiverse-scaleway"
-version = "1.63.0"
+version = "1.64.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "packaging" },
     { name = "pulumi" },
     { name = "semver" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/e7/df/49dd73e051eca9ea0d4564f0ed7a8d5928633dc3dda3b5143df72d1d12e5/pulumiverse_scaleway-1.63.0.tar.gz", hash = "sha256:355a8edf7dff30a501115223e0bd5660e830a115bd9c2c0342a61a780147c2ee", size = 1378204, upload-time = "2026-11-29T10:44:17.057Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/11/42/ec4ac4f9e68d8279e554514dd8fe05b9c6e887add3b8be1bff9b298319db/pulumiverse_scaleway-1.64.0.tar.gz", hash = "sha256:dbf4e0a1819583e9a37fa799bfd796413fb7b19a0abb1590ac45abc994a902ca", size = 1380848, upload-time = "2026-12-02T08:53:28.17Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/5d/ef/31e80c79ee585e1ae1921ecb66edba63f0d968e97de7f7db0846d627e3b4/pulumiverse_scaleway-1.63.0-py3-none-any.whl", hash = "sha256:94710295b629e51266e3921ab883912b2ff5f533dd0fe391bc403bc11c7296e0", size = 2065411, upload-time = "2026-11-29T10:44:15.447Z" },
+    { url = "https://files.pythonhosted.org/packages/1b/1f/d0ca617ff0d5a0e597c68b50b6ebbef28010a1185a20171cf3167699eaa8/pulumiverse_scaleway-1.64.0-py3-none-any.whl", hash = "sha256:af8e631ac77e09c44d9e6179c1785df87fe5c9c978e6425c13b1a624fd08de00", size = 2067585, upload-time = "2026-12-02T08:53:26.471Z" },
 ]
 
 [[package]]
